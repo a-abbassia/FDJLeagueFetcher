@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		A77570A42EB922BE00C0026B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A775708B2EB922BC00C0026B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A77570922EB922BC00C0026B;
+			remoteInfo = FDJLeagueFetcher;
+		};
+		A77570AE2EB922BE00C0026B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A775708B2EB922BC00C0026B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A77570922EB922BC00C0026B;
+			remoteInfo = FDJLeagueFetcher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A77570932EB922BC00C0026B /* FDJLeagueFetcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FDJLeagueFetcher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A77570A32EB922BE00C0026B /* FDJLeagueFetcherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FDJLeagueFetcherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A77570AD2EB922BE00C0026B /* FDJLeagueFetcherUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FDJLeagueFetcherUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A77570952EB922BC00C0026B /* FDJLeagueFetcher */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FDJLeagueFetcher;
+			sourceTree = "<group>";
+		};
+		A77570A62EB922BE00C0026B /* FDJLeagueFetcherTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FDJLeagueFetcherTests;
+			sourceTree = "<group>";
+		};
+		A77570B02EB922BE00C0026B /* FDJLeagueFetcherUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FDJLeagueFetcherUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A77570902EB922BC00C0026B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A77570A02EB922BE00C0026B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A77570AA2EB922BE00C0026B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A775708A2EB922BC00C0026B = {
+			isa = PBXGroup;
+			children = (
+				A77570952EB922BC00C0026B /* FDJLeagueFetcher */,
+				A77570A62EB922BE00C0026B /* FDJLeagueFetcherTests */,
+				A77570B02EB922BE00C0026B /* FDJLeagueFetcherUITests */,
+				A77570942EB922BC00C0026B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A77570942EB922BC00C0026B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A77570932EB922BC00C0026B /* FDJLeagueFetcher.app */,
+				A77570A32EB922BE00C0026B /* FDJLeagueFetcherTests.xctest */,
+				A77570AD2EB922BE00C0026B /* FDJLeagueFetcherUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A77570922EB922BC00C0026B /* FDJLeagueFetcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A77570B72EB922BE00C0026B /* Build configuration list for PBXNativeTarget "FDJLeagueFetcher" */;
+			buildPhases = (
+				A775708F2EB922BC00C0026B /* Sources */,
+				A77570902EB922BC00C0026B /* Frameworks */,
+				A77570912EB922BC00C0026B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A77570952EB922BC00C0026B /* FDJLeagueFetcher */,
+			);
+			name = FDJLeagueFetcher;
+			packageProductDependencies = (
+			);
+			productName = FDJLeagueFetcher;
+			productReference = A77570932EB922BC00C0026B /* FDJLeagueFetcher.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A77570A22EB922BE00C0026B /* FDJLeagueFetcherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A77570BA2EB922BE00C0026B /* Build configuration list for PBXNativeTarget "FDJLeagueFetcherTests" */;
+			buildPhases = (
+				A775709F2EB922BE00C0026B /* Sources */,
+				A77570A02EB922BE00C0026B /* Frameworks */,
+				A77570A12EB922BE00C0026B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A77570A52EB922BE00C0026B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A77570A62EB922BE00C0026B /* FDJLeagueFetcherTests */,
+			);
+			name = FDJLeagueFetcherTests;
+			packageProductDependencies = (
+			);
+			productName = FDJLeagueFetcherTests;
+			productReference = A77570A32EB922BE00C0026B /* FDJLeagueFetcherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A77570AC2EB922BE00C0026B /* FDJLeagueFetcherUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A77570BD2EB922BE00C0026B /* Build configuration list for PBXNativeTarget "FDJLeagueFetcherUITests" */;
+			buildPhases = (
+				A77570A92EB922BE00C0026B /* Sources */,
+				A77570AA2EB922BE00C0026B /* Frameworks */,
+				A77570AB2EB922BE00C0026B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A77570AF2EB922BE00C0026B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A77570B02EB922BE00C0026B /* FDJLeagueFetcherUITests */,
+			);
+			name = FDJLeagueFetcherUITests;
+			packageProductDependencies = (
+			);
+			productName = FDJLeagueFetcherUITests;
+			productReference = A77570AD2EB922BE00C0026B /* FDJLeagueFetcherUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A775708B2EB922BC00C0026B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					A77570922EB922BC00C0026B = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					A77570A22EB922BE00C0026B = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = A77570922EB922BC00C0026B;
+					};
+					A77570AC2EB922BE00C0026B = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = A77570922EB922BC00C0026B;
+					};
+				};
+			};
+			buildConfigurationList = A775708E2EB922BC00C0026B /* Build configuration list for PBXProject "FDJLeagueFetcher" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A775708A2EB922BC00C0026B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A77570942EB922BC00C0026B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A77570922EB922BC00C0026B /* FDJLeagueFetcher */,
+				A77570A22EB922BE00C0026B /* FDJLeagueFetcherTests */,
+				A77570AC2EB922BE00C0026B /* FDJLeagueFetcherUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A77570912EB922BC00C0026B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A77570A12EB922BE00C0026B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A77570AB2EB922BE00C0026B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A775708F2EB922BC00C0026B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A775709F2EB922BE00C0026B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A77570A92EB922BE00C0026B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A77570A52EB922BE00C0026B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A77570922EB922BC00C0026B /* FDJLeagueFetcher */;
+			targetProxy = A77570A42EB922BE00C0026B /* PBXContainerItemProxy */;
+		};
+		A77570AF2EB922BE00C0026B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A77570922EB922BC00C0026B /* FDJLeagueFetcher */;
+			targetProxy = A77570AE2EB922BE00C0026B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A77570B52EB922BE00C0026B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A77570B62EB922BE00C0026B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A77570B82EB922BE00C0026B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FDJLeagueFetcher/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veytek.FDJLeagueFetcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A77570B92EB922BE00C0026B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FDJLeagueFetcher/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veytek.FDJLeagueFetcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A77570BB2EB922BE00C0026B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veytek.FDJLeagueFetcherTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FDJLeagueFetcher.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FDJLeagueFetcher";
+			};
+			name = Debug;
+		};
+		A77570BC2EB922BE00C0026B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veytek.FDJLeagueFetcherTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FDJLeagueFetcher.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FDJLeagueFetcher";
+			};
+			name = Release;
+		};
+		A77570BE2EB922BE00C0026B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veytek.FDJLeagueFetcherUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FDJLeagueFetcher;
+			};
+			name = Debug;
+		};
+		A77570BF2EB922BE00C0026B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veytek.FDJLeagueFetcherUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FDJLeagueFetcher;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A775708E2EB922BC00C0026B /* Build configuration list for PBXProject "FDJLeagueFetcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A77570B52EB922BE00C0026B /* Debug */,
+				A77570B62EB922BE00C0026B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A77570B72EB922BE00C0026B /* Build configuration list for PBXNativeTarget "FDJLeagueFetcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A77570B82EB922BE00C0026B /* Debug */,
+				A77570B92EB922BE00C0026B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A77570BA2EB922BE00C0026B /* Build configuration list for PBXNativeTarget "FDJLeagueFetcherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A77570BB2EB922BE00C0026B /* Debug */,
+				A77570BC2EB922BE00C0026B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A77570BD2EB922BE00C0026B /* Build configuration list for PBXNativeTarget "FDJLeagueFetcherUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A77570BE2EB922BE00C0026B /* Debug */,
+				A77570BF2EB922BE00C0026B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A775708B2EB922BC00C0026B /* Project object */;
+}
