@@ -2,7 +2,7 @@
 //  League.swift
 //  FDJLeagueFetcher
 //
-//  Created by Aymen Abbassia on 03/11/2025.
+//  Created by Aymen Abbassia on 04/11/2025.
 //
 
 struct League: Decodable {
@@ -17,6 +17,6 @@ struct League: Decodable {
     }
 }
 
-struct LeagueResponse: Decodable {
+struct LeaguesResponse: Decodable {
     let leagues: [League]
 }
