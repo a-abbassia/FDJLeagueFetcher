@@ -40,7 +40,7 @@ struct CardView: View {
                     Text(title)
                         .font(.headline)
                         .multilineTextAlignment(.center)
-                        .lineLimit(2)
+                        .lineLimit(1)
                 }
                 
                 if let subtitle = subtitle {
@@ -53,7 +53,7 @@ struct CardView: View {
         }
         .padding()
         .frame(maxWidth: .infinity)
-        .background(Color.fdj_lightGray)
+        .background(Color.fdj_blueLight.opacity(0.3))
         .cornerRadius(Radius._12)
     }
 }

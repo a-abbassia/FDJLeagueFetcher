@@ -39,15 +39,6 @@ struct LeaguesView: View {
                 ligueListView
             }
             .onViewDidLoad(perform: fetchLeagues)
-//            .toolbar {
-//                if viewModel.selectedLeague != nil || !viewModel.searchText.isEmpty {
-//                    ToolbarItem(placement: .navigationBarTrailing) {
-//                        Button(Strings.Navigation.cancel) {
-//                            viewModel.clearSearch()
-//                        }
-//                    }
-//                }
-//            }
         }
     }
     

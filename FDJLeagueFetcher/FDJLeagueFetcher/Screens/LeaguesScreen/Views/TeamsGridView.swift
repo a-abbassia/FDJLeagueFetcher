@@ -21,9 +21,13 @@ struct TeamsGridView: View {
             VStack(alignment: .leading) {
                 Text(String(format: Strings.Teams.headerFormat, leagueName))
                     .font(.headline)
+                    .foregroundColor(.white)
                     .padding()
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color.fdj_lightGray)
+                    .background(Color.fdj_blueDark)
+                    .cornerRadius(Radius._12)
+                    .padding(.horizontal)
+                    
                 
                 LazyVGrid(columns: columns, spacing: Spacing._16) {
                     ForEach(teams, id: \.idTeam) { team in

@@ -51,7 +51,7 @@ final class LeaguesViewModel: ObservableObject {
     @MainActor
     func selectLeague(_ league: League) async {
         selectedLeague = league
-        searchText = ""
+        searchText = league.name
         isLoading = true
         errorMessage = nil
         
