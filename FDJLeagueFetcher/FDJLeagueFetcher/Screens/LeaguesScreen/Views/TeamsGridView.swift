@@ -12,22 +12,22 @@ struct TeamsGridView: View {
     let leagueName: String
     
     let columns = [
-        GridItem(.flexible(), spacing: 16),
-        GridItem(.flexible(), spacing: 16)
+        GridItem(.flexible(), spacing: Spacing._16),
+        GridItem(.flexible(), spacing: Spacing._16)
     ]
     
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 0) {
-                Text("Équipes de \(leagueName)")
+            VStack(alignment: .leading) {
+                Text(String(format: Strings.Teams.headerFormat, leagueName))
                     .font(.headline)
                     .padding()
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color(.systemGray6))
+                    .background(Color.fdj_lightGray)
                 
-                LazyVGrid(columns: columns, spacing: 16) {
+                LazyVGrid(columns: columns, spacing: Spacing._16) {
                     ForEach(teams, id: \.idTeam) { team in
-                        TeamCardView(team: team)
+                        CardView(title: team.name, subtitle: team.league, imageURL: team.imageURL)
                     }
                 }
                 .padding()
@@ -37,5 +37,5 @@ struct TeamsGridView: View {
 }
 
 #Preview {
-    TeamsGridView(teams: [Team(idTeam: UUID().uuidString, name: "PSG", image: "https://r2.thesportsdb.com/images/media/team/badge/ix6q4w1678808069.png", league: "French Ligue 1")], leagueName: "French Ligue 1")
+    TeamsGridView(teams: [Team(idTeam: UUID().uuidString, name: "PSG", imageURL: "https://r2.thesportsdb.com/images/media/team/badge/ix6q4w1678808069.png", league: "French Ligue 1")], leagueName: "French Ligue 1")
 }

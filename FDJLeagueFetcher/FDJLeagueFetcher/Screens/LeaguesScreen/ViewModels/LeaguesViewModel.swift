@@ -7,7 +7,6 @@
 
 import Foundation
 
-@MainActor
 final class LeaguesViewModel: ObservableObject {
     @Published var allLeagues: [League] = []
     @Published var teams: [Team] = []
@@ -30,11 +29,9 @@ final class LeaguesViewModel: ObservableObject {
     
     init(repository: LeaguesRepositoryProtocol = LeaguesRepository()) {
         self.repository = repository
-        Task {
-            await loadLeagues()
-        }
     }
     
+    @MainActor
     func loadLeagues() async {
         isLoading = true
         errorMessage = nil
@@ -51,6 +48,7 @@ final class LeaguesViewModel: ObservableObject {
         }
     }
     
+    @MainActor
     func selectLeague(_ league: League) async {
         selectedLeague = league
         searchText = ""

@@ -8,13 +8,13 @@
 struct Team: Decodable {
     let idTeam: String
     let name: String
-    let image: String?
+    let imageURL: String?
     let league: String?
     
     private enum CodingKeys: String, CodingKey {
         case idTeam = "idTeam"
         case name = "strTeam"
-        case image = "strBadge"
+        case imageURL = "strBadge"
         case league = "strLeague"
     }
 }

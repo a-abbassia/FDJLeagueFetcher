@@ -18,17 +18,17 @@ enum NetworkError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .invalidURL:
-            return "L'URL de la requête est invalide."
+            return Strings.Error.invalidURL
         case .noData:
-            return "Aucune donnée reçue du serveur."
+            return Strings.Error.noData
         case .decodingError:
-            return "Erreur lors de l'analyse des données."
+            return Strings.Error.decodingError
         case .serverError(let statusCode):
-            return "Erreur serveur (Code: \(statusCode))."
+            return String(format: Strings.Error.serverError, statusCode)
         case .networkFailure(let error):
-            return "Erreur réseau: \(error.localizedDescription)"
+            return String(format: Strings.Error.networkFailure, error.localizedDescription)
         case .unknown:
-            return "Une erreur inconnue s'est produite."
+            return Strings.Error.unknown
         }
     }
 }

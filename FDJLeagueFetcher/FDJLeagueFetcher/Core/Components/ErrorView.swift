@@ -12,29 +12,29 @@ struct ErrorView: View {
     let retry: () -> Void
     
     var body: some View {
-        VStack(spacing: 16) {
-            Image(systemName: "exclamationmark.triangle")
-                .font(.system(size: 60))
-                .foregroundColor(.orange)
+        VStack(spacing: Spacing._16) {
+            Image(systemName: Icons.Leagues.exclamationTriangle)
+                .font(.system(size: FrameSize._60))
+                .foregroundColor(Color.fdj_orange)
             
-            Text("Erreur")
+            Text(Strings.Error.title)
                 .font(.title2)
                 .fontWeight(.bold)
             
             Text(message)
                 .font(.body)
-                .foregroundColor(.secondary)
+                .foregroundColor(Color.fdj_darkGray)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal)
             
             Button(action: retry) {
-                Text("Réessayer")
+                Text(Strings.Error.retry)
                     .fontWeight(.semibold)
                     .foregroundColor(.white)
-                    .padding(.horizontal, 32)
-                    .padding(.vertical, 12)
-                    .background(Color.blue)
-                    .cornerRadius(10)
+                    .padding(.horizontal, Padding._32)
+                    .padding(.vertical, Padding._12)
+                    .background(Color.fdj_blueLight)
+                    .cornerRadius(Radius._12)
             }
         }
         .padding()

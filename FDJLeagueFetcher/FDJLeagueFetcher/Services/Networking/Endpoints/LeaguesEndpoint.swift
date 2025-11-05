@@ -10,15 +10,15 @@ enum LeaguesEndpoint: Endpoint {
     case teamsByLeague(leagueName: String)
     
     var baseURL: String {
-        return "https://www.thesportsdb.com/api/v1/json/123"
+        return Constants.Network.baseURL
     }
     
     var path: String {
         switch self {
         case .allLeagues:
-            return "/all_leagues.php"
+            return Constants.Endpoints.allLeagues
         case .teamsByLeague:
-            return "/search_all_teams.php"
+            return Constants.Endpoints.searchTeams
         }
     }
     
@@ -27,7 +27,7 @@ enum LeaguesEndpoint: Endpoint {
     }
     
     var headers: [String: String]? {
-        return ["Content-Type": "application/json"]
+        return [Constants.Network.contentTypeKey: Constants.Network.contentTypeValue]
     }
     
     var parameters: [String: String]? {
@@ -35,7 +35,7 @@ enum LeaguesEndpoint: Endpoint {
         case .allLeagues:
             return nil
         case .teamsByLeague(let leagueName):
-            return ["l": leagueName]
+            return [Constants.Endpoints.leagueParameter: leagueName]
         }
     }
 }
